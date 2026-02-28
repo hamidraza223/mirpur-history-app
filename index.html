@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mirpur History with Hamid Mughal</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  font-family: Arial, sans-serif;
+  background:#f2f2f2;
+}
+
+/* ===== LOGIN BACKGROUND ===== */
+.login-bg{
+  background:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470');
+  background-size:cover;
+  background-position:center;
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.login-box{
+  background:rgba(255,255,255,0.95);
+  padding:25px;
+  width:90%;
+  max-width:350px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.login-box h2{
+  margin-bottom:15px;
+}
+
+.login-box input,button{
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+button{
+  background:#0a7a3b;
+  color:white;
+  border:none;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+/* ===== HISTORY PAGE ===== */
+#historyPage{
+  display:none;
+}
+
+header{
+  background:#0a7a3b;
+  color:white;
+  padding:20px;
+  text-align:center;
+}
+
+.container{
+  max-width:1000px;
+  margin:20px auto;
+  background:white;
+  padding:20px;
+  border-radius:12px;
+}
+
+.container p{
+  line-height:1.9;
+  text-align:justify;
+  margin-bottom:15px;
+}
+
+footer{
+  text-align:center;
+  padding:15px;
+  background:#eee;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== LOGIN PAGE ===== -->
+<div class="login-bg" id="loginPage">
+  <div class="login-box">
+    <h2>Login</h2>
+    <input type="text" id="name" placeholder="Enter Name" required>
+    <button onclick="login()">Start</button>
+  </div>
+</div>
+
+<!-- ===== HISTORY PAGE ===== -->
+<div id="historyPage">
+<header>
+  <h1>Mirpur History with Hamid Mughal</h1>
+  <p>Azad Kashmir | History | Culture</p>
+</header>
+
+<div class="container" id="story">
+
+<p>
+میرپور آزاد کشمیر ایک قدیم اور تاریخی شہر ہے جو آزاد جموں و کشمیر کے جنوب میں واقع ہے۔
+یہ شہر اپنی جغرافیائی اہمیت، ثقافتی ورثے اور بیرون ملک مقیم کشمیریوں کی وجہ سے خاص شہرت رکھتا ہے۔
+قدیم زمانے سے یہ علاقہ مختلف تہذیبوں اور حکومتوں کا مرکز رہا ہے۔
+</p>
+
+<p>
+میرپور کی تاریخ صدیوں پر محیط ہے۔ ماہرینِ تاریخ کے مطابق یہ علاقہ قدیم دور میں
+تجارتی راستوں کا اہم حصہ تھا۔ دریائے جہلم کے قریب واقع ہونے کی وجہ سے یہاں زراعت اور
+تجارت کو فروغ ملا۔ لوگ کھیتی باڑی، مویشی پالنے اور تجارت سے وابستہ تھے۔
+</p>
+
+<p>
+مغل دور میں میرپور اور اس کے گرد و نواح میں امن و امان کی صورتحال بہتر رہی۔
+مغل حکمرانوں نے اس خطے میں نظم و نسق قائم کیا اور زراعت کو فروغ دیا۔
+اس دور میں مساجد، سرائے اور راستوں کی تعمیر کی گئی جس سے علاقے میں ترقی ہوئی۔
+</p>
+
+<p>
+مغل دور کے بعد سکھ حکمرانوں کا دور آیا۔
+اس دور میں عوام کو کئی مشکلات کا سامنا کرنا پڑا۔
+بعد ازاں ڈوگرہ راج کے تحت میرپور آیا جہاں عوام پر بھاری ٹیکس عائد کیے گئے۔
+اس دور میں بھی میرپور کے لوگوں نے صبر، ہمت اور محنت کا مظاہرہ کیا۔
+</p>
+
+<p>
+1947ء کی تقسیمِ ہند میرپور کی تاریخ کا ایک اہم موڑ ثابت ہوئی۔
+اس دور میں میرپور کے لوگوں نے قربانیاں دیں اور آزادی کی جدوجہد میں حصہ لیا۔
+تقسیم کے بعد میرپور آزاد کشمیر کا حصہ بنا اور ایک نئی تاریخ کا آغاز ہوا۔
+</p>
+
+<p>
+منگلا ڈیم کی تعمیر میرپور کی تاریخ کا ایک اور اہم باب ہے۔
+اس منصوبے کے تحت کئی پرانے دیہات زیرِ آب آ گئے اور ہزاروں لوگوں کو نقل مکانی کرنا پڑی۔
+اگرچہ یہ ایک مشکل مرحلہ تھا، مگر اس منصوبے نے پاکستان کو بجلی اور آبپاشی کے فوائد فراہم کیے۔
+</p>
+
+<p>
+منگلا ڈیم کے بعد میرپور کی جغرافیائی اور معاشی صورتحال میں نمایاں تبدیلی آئی۔
+نئے شہر کی تعمیر کی گئی اور جدید سہولیات فراہم کی گئیں۔
+آج منگلا جھیل میرپور کی خوبصورتی اور سیاحت کا اہم مرکز سمجھی جاتی ہے۔
+</p>
+
+<p>
+میرپور کو "لٹل برطانیہ" بھی کہا جاتا ہے کیونکہ یہاں کے بہت سے لوگ برطانیہ میں مقیم ہیں۔
+بیرونِ ملک مقیم کشمیریوں نے میرپور کی ترقی میں اہم کردار ادا کیا۔
+انہوں نے تعلیم، صحت اور انفراسٹرکچر کے شعبوں میں سرمایہ کاری کی۔
+</p>
+
+<p>
+میرپور کی ثقافت سادگی اور روایات سے بھرپور ہے۔
+یہاں شادی بیاہ، تہوار اور سماجی تقریبات روایتی انداز میں منائی جاتی ہیں۔
+لوگ مہمان نواز، محنتی اور بااخلاق ہیں۔
+پوٹوہاری اور کشمیری زبان یہاں عام بولی جاتی ہیں۔
+</p>
+
+<p>
+تعلیم کے شعبے میں بھی میرپور نے ترقی کی ہے۔
+یہاں اسکول، کالج اور یونیورسٹیاں قائم کی گئی ہیں۔
+نوجوان نسل تعلیم حاصل کر کے ملک اور بیرونِ ملک خدمات سر انجام دے رہی ہے۔
+</p>
+
+<p>
+قدرتی حسن کے لحاظ سے میرپور ایک خوبصورت خطہ ہے۔
+پہاڑ، جھیلیں اور سرسبز میدان اس علاقے کو دلکش بناتے ہیں۔
+منگلا جھیل کے کنارے سیاح بڑی تعداد میں آتے ہیں۔
+</p>
+
+<p>
+آج کا میرپور ایک جدید شہر کی شکل اختیار کر چکا ہے،
+مگر اس کی جڑیں اپنی تاریخ اور ثقافت سے جڑی ہوئی ہیں۔
+میرپور کی تاریخ ہمیں قربانی، محنت اور استقامت کا درس دیتی ہے۔
+</p>
+
+<p>
+میرپور آزاد کشمیر کا ماضی، حال اور مستقبل ایک دوسرے سے جڑا ہوا ہے۔
+یہ شہر نہ صرف کشمیر بلکہ پورے پاکستان کے لیے فخر کا باعث ہے۔
+</p>
+</div>
+
+<footer>
+© 2026 | Mirpur History with Hamid Mughal
+</footer>
+</div>
+
+<script>
+function login(){
+  document.getElementById("loginPage").style.display="none";
+  document.getElementById("historyPage").style.display="block";
+}
+</script>
+<div style="text-align:center; margin:20px 0;">
+  <a 
+    href="https://www.google.com/maps?q=Mirpur+Azad+Kashmir" 
+    target="_blank"
+    style="
+      display:inline-block;
+      padding:15px 25px;
+      background:#1e88e5;
+      color:white;
+      font-size:18px;
+      text-decoration:none;
+      border-radius:10px;
+      font-weight:bold;
+      box-shadow:0 4px 10px rgba(0,0,0,0.3);
+    "
+  >
+    📍 View Map of Mirpur Azad Kashmir
+  </a>
+</div>
+</body>
+</html>
